@@ -1,0 +1,53 @@
+body
+{
+    
+}
+
+h1{
+    border-style: dotted;
+    background-color: bisque;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    height: 39px;
+    width: 75%;
+}
+pre {
+    text-align: center;
+    background-color: #ce3d3d;
+    padding: 10px;
+    border-radius: 5px;
+    
+
+}
+table ,th, td
+{
+    text-align: center;
+    border: #ce3d3d;
+    border-style: solid;
+    border-width: 2px;
+    margin: auto;
+    width: 50%;
+    background-color: bisque;
+    padding: 10px;
+    border-radius: 5px;
+     border-collapse: collapse;
+}
+label {
+    background-color: blanchedalmond;
+    font-weight: bold;
+    width: 20%;
+    text-align: left;
+    display: block;
+    margin-left: 0;
+}
+
+select {
+    background-color: blanchedalmond;
+    font-weight: bold;
+    width: 21%;
+    text-align: left;
+    display: block;
+    margin-left: 0;
+}
+
